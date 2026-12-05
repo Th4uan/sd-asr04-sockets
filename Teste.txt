@@ -1,0 +1,26 @@
+Teste local em TCP; quatro resultados corretos e erro de divisão por zero.
+
+{
+  "results": [
+    {
+      "ok": true,
+      "result": 5.0
+    },
+    {
+      "ok": true,
+      "result": 7.0
+    },
+    {
+      "ok": true,
+      "result": 42.0
+    },
+    {
+      "ok": true,
+      "result": 3.5
+    },
+    {
+      "ok": false,
+      "error": "divisão por zero"
+    }
+  ]
+}
